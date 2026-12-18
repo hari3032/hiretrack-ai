@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="HireTrack AI UI Automation Suite">
+    <test name="Smoke and Regression">
+        <classes>
+            <class name="com.hari.hiretrack.tests.LoginTest"/>
+            <class name="com.hari.hiretrack.tests.DashboardTest"/>
+            <class name="com.hari.hiretrack.tests.JobTest"/>
+            <class name="com.hari.hiretrack.tests.PipelineTest"/>
+            <class name="com.hari.hiretrack.tests.SkillMatchTest"/>
+            <class name="com.hari.hiretrack.tests.ChatbotTest"/>
+            <class name="com.hari.hiretrack.tests.MockTestTest"/>
+            <class name="com.hari.hiretrack.tests.SearchFilterTest"/>
+        </classes>
+    </test>
+</suite>
